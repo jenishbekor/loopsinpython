@@ -2,6 +2,8 @@
 
 ## Prepared by: Name Surname Group
 
+![Game pictures](images/hangmann.png)
+
 ### Presentation
 
 My presentation is [here](https://docs.google.com/presentation/d/1WiToHmW5i9hKP16eDwO22tPXVsLFvpdCO9_CicaxDXM/edit?usp=sharing).
